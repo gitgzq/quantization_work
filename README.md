@@ -76,6 +76,4 @@ python eval_nlic.py \
 Running real entropy coding creates `rec_and_bin/` under this repository. The reconstructed images are saved to `rec_and_bin/rec/`, and the generated binary files are saved to `rec_and_bin/bin/`. In this mode, `bpp` is computed from the actual `.bin` file sizes.
 
 ## Notes
-This repository is a cleaned re-implementation of the model described in our
-TCSVT2025 paper. The code was rearranged into a compact evaluation package;
-the model structure and core operations follow the paper implementation.
+This repository provides a re-implementation of NLIC with newly trained checkpoints, achieving comparable rate-distortion performance at the four evaluated operating points.
